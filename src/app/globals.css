@@ -1,10 +1,15 @@
+/* src/app/globals.css */
+
+/* Import Tailwind */
 @import "tailwindcss";
 
+/* Theme colors */
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
 
+/* Inline theme variables (untuk Tailwind atau custom properties) */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -12,6 +17,7 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/* Dark mode support */
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
@@ -19,8 +25,64 @@
   }
 }
 
+/* Base styles */
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background images (gunakan public folder untuk Next.js) */
+.bg-hero {
+  background-image: url('/Home.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-mwehehehe {
+  background-image: url('/Mwehehehe.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-njir {
+  background-image: url('/Normal.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-family {
+  background-image: url('/Family.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #2563eb; /* Tailwind blue-600 */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: black;
+  color: white;
+}
+
+.btn-cta {
+  background-color: white;
+  color: #2563eb;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+  background-color: black;
+  color: white;
 }
